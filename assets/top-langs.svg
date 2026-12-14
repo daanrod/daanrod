@@ -13,11 +13,11 @@
     <text x="25" y="40" class="title">Most Used Languages</text>
     <line x1="25" y1="50" x2="375" y2="50" stroke="#1f6feb33" stroke-width="1" />
     <clipPath id="barClip"><rect x="25" y="60" width="350" height="10" rx="5" /></clipPath>
-    <g clip-path="url(#barClip)"><rect x="25.00" y="60" width="205.59" height="10" fill="#dea584" /><rect x="230.59" y="60" width="62.39" height="10" fill="#3178c6" /><rect x="292.97" y="60" width="43.96" height="10" fill="#f1e05a" /><rect x="336.93" y="60" width="27.35" height="10" fill="#3572A5" /><rect x="364.28" y="60" width="7.06" height="10" fill="#663399" /><rect x="371.33" y="60" width="3.67" height="10" fill="#012456" /></g>
+    <g clip-path="url(#barClip)"><rect x="25.00" y="60" width="205.96" height="10" fill="#dea584" /><rect x="230.96" y="60" width="62.21" height="10" fill="#3178c6" /><rect x="293.17" y="60" width="43.88" height="10" fill="#f1e05a" /><rect x="337.05" y="60" width="27.26" height="10" fill="#3572A5" /><rect x="364.31" y="60" width="7.03" height="10" fill="#663399" /><rect x="371.34" y="60" width="3.66" height="10" fill="#012456" /></g>
     
     <circle cx="31" cy="101" r="6" fill="#dea584" />
     <text x="45" y="105" class="label">Rust</text>
-    <text x="190" y="105" class="muted" text-anchor="end">57.7%</text>
+    <text x="190" y="105" class="muted" text-anchor="end">57.8%</text>
     <circle cx="206" cy="101" r="6" fill="#3178c6" />
     <text x="220" y="105" class="label">TypeScript</text>
     <text x="365" y="105" class="muted" text-anchor="end">17.5%</text>
